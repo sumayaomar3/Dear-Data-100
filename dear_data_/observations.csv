@@ -1,9 +1,9 @@
 No,Editing Style,Subject,Music Genre
-1, Jugg,gaming,Hip-hop
-2, Transition,Show,Pop
+1,Jugg,gaming,Hip-hop
+2,Transition,Show,Pop
 3,Transition,Singer,R&B
 4,Candy Style,Anime,Pop
-5,mixed media,Gaming,Pop
+5,Mixed Media,Gaming,Pop
 6,Jugg,Show,Hip-hop
 7,Velocity,Singer,Hip-hop
 8,Velocity,Kpop Idol,Latin&Urbano
@@ -16,3 +16,12 @@ No,Editing Style,Subject,Music Genre
 15,Velocity,Show,R&B
 16,Mixed Media,Singer,Folk
 17,Jugg,Anime,Hip-hop
+18,Transition,Singer,EDM
+19,Candy Style,Singer,Pop
+20,Jugg,Show,Pop
+21,Transition,Anime,Hip-hop
+22,Velocity,Anime,R&B
+23,Transition,Gaming,EDM
+24,Velocity,Show,R&B
+25,Jugg,Kpop Idol,Latin&Urbano
+26,Mixed Media,Anime,Folk

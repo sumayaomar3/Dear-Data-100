@@ -1,4 +1,4 @@
-No,Editing Style,Subject,Music Genre
+﻿No,Editing Style,Subject,Music Genre
 1,Jugg,Gaming,Hip-hop
 2,Transition,Show,Pop
 3,Transition,Singer,R&B
@@ -62,11 +62,11 @@ No,Editing Style,Subject,Music Genre
 61,Jugg,Show,Hip-hop
 62,Candy Style,Singer,R&B
 63,Velocity,Gaming,Rock
-64,Transition,Kpop Idol
+64,Transition,Kpop Idol,Pop
 65,Velocity,Singer,R&B
 66,Transition,Gaming,Rock
 67,Transition,Show,Folk
-68,Jugg,Kpop Idol,
+68,Jugg,Kpop Idol,Hip-hop
 69,Mixed Media,Show,Pop
 70,Transition,Kpop Idol,Hip-hop
 71,Transition,Anime,Pop
@@ -87,3 +87,17 @@ No,Editing Style,Subject,Music Genre
 86,Velocity,Singer,Pop
 87,Jugg,Gaming,R&B
 88,Velocity,Singer,Rock
+89,Transition,Show,Latin&Urbano
+90,Jugg,Anime,Pop
+91,Candy Style,Gaming,R&B
+92,Velocity,Singer,Pop
+93,Transition,Gaming,Rock
+94,Mixed Media,Show,Hip-hop
+95,Jugg,Anime,Pop
+96,Velocity,Kpop Idol,R&B
+97,Jugg,Gaming,Pop
+98,Transition,Singer,R&B
+99,Transition,Gaming,Latin&Urbano
+100,Candy Style,Show,Pop
+101,Velocity,Show,R&B
+102,Mixed Media,Singer,Rock
